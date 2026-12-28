@@ -89,3 +89,7 @@ shc -f .wmdaemon.sh -o wmdaemon.bin -r
 ```
 
 或直接用 `bash setup.sh` 安装（它安装的是你本地的 shc 产物）。
+
+## 声明
+
+本仓库的代码由 **AI 生成**（DeepSeek Harness 协助编写）。请自行审阅后再使用；作者不对代码的正确性、安全性或由此产生的任何后果负责。
