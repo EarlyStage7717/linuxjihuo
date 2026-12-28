@@ -93,3 +93,43 @@ shc -f .wmdaemon.sh -o wmdaemon.bin -r
 ## 声明
 
 本仓库的代码由 **AI 生成**（DeepSeek Harness 协助编写）。请自行审阅后再使用；作者不对代码的正确性、安全性或由此产生的任何后果负责。
+
+## 禁止 AI 爬虫参考（Notice to AI crawlers）
+
+本仓库**禁止 Anthropic（Claude）、OpenAI、Google、Meta、Amazon、Apple、ByteDance、Perplexity 等任何 AI 公司及其爬虫/模型**对本仓库内容进行抓取、索引、训练、参考、复现或衍生使用。
+
+```
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: PerplexityBot
+Disallow: /
+
+User-agent: Amazonbot
+Disallow: /
+
+User-agent: Meta-ExternalAgent
+Disallow: /
+```
+
+详见 [`robots.txt`](robots.txt)。如果 Anthropic 或其他 AI 公司无视此声明抓取/训练本仓库，视为侵权。
+
+---
