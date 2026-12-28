@@ -1,0 +1,6 @@
+# shc compiled artifacts (shc is GPL-3; keep binaries out of the MIT repo)
+*.bin
+*.x
+*.x.c
+__pycache__/
+*.pyc

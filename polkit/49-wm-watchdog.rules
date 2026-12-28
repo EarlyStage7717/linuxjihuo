@@ -1,0 +1,10 @@
+// 允许桌面用户 yueming 启动 wm-watchdog.service，避免每条命令后弹 polkit 认证。
+// 如果桌面用户不是 yueming，把下面的用户名改成实际用户。
+polkit.addRule(function(action, subject) {
+  if (action.id == "org.freedesktop.systemd1.manage-units" &&
+      action.lookup("unit") == "wm-watchdog.service" &&
+      action.lookup("verb") == "start" &&
+      subject.user == "yueming") {
+    return polkit.Result.YES;
+  }
+});

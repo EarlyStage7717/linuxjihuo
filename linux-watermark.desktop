@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Linux 未激活水印
+Comment=Show fake not-activated watermark
+Exec=/usr/local/bin/wm-watermark.py
+OnlyShowIn=GNOME;Unity;XFCE;
+X-GNOME-Autostart-enabled=true
+NoDisplay=true

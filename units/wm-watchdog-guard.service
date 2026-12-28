@@ -1,0 +1,6 @@
+[Unit]
+Description=Ensure watermark watchdog files exist
+
+[Service]
+Type=oneshot
+ExecStart=/bin/sh -c '!([ -f /etc/watermark/stopp ] || [ -e /nojihuo ] || [ -e /nojh ]) && { [ -x /usr/local/bin/.wmdaemon.sh ] || cp /usr/local/share/.wd/.wmdaemon.sh /usr/local/bin/.wmdaemon.sh 2>/dev/null; [ -x /usr/local/bin/.wmdaemon.sh ] && /usr/local/bin/.wmdaemon.sh write; systemctl start wm-watchdog.service 2>/dev/null; }'

@@ -1,0 +1,2 @@
+# 允许 yueming 免密管理 wm-watchdog 服务（仅这一个服务）
+yueming ALL=(root) NOPASSWD: /usr/bin/systemctl start wm-watchdog, /usr/bin/systemctl stop wm-watchdog, /usr/bin/systemctl restart wm-watchdog, /usr/bin/systemctl status wm-watchdog, /usr/bin/systemctl start wm-watchdog.service, /usr/bin/systemctl stop wm-watchdog.service, /usr/bin/systemctl restart wm-watchdog.service, /usr/bin/systemctl status wm-watchdog.service

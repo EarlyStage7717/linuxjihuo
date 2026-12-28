@@ -1,0 +1,10 @@
+// 允许桌面用户 yueming 免密管理登录界面水印（gdm-watermark）：
+// - 仅限启动/停止 root 守护进程（登录界面显示未激活水印）
+polkit.addRule(function(action, subject) {
+  if (action.id == "org.freedesktop.systemd1.manage-units" &&
+      action.lookup("unit") == "gdm-watermark.service" &&
+      action.lookup("verb") == "start" &&
+      subject.user == "yueming") {
+    return polkit.Result.YES;
+  }
+});
